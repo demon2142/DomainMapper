@@ -11,6 +11,7 @@ admeld.com
 admob-cn.com
 admob.com
 ads.youtube.com
+adsbygoogle.com
 adsense.com
 adsensecustomsearchads.com
 adsenseformobileapps.com
@@ -21,16 +22,22 @@ advertiserscommunity.com
 adwords-community.com
 adwords.com
 adwordsexpress.com
+ai.dev
 ai.google
 ai.google.dev
 ai.googleapis.com
 ai.studio
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
+aisandbox-pa.googleapis.com
 alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
+alkalimakersuiteapplets.pa.clients.google.com
+alkalimakersuiteapplets.pa.clients6.google.com
 alt1-mtalk.google.com
 alt2-mtalk.google.com
 alt3-mtalk.google.com
@@ -246,6 +253,7 @@ g.dev
 g.page
 gateway.dev
 gcr.io
+geller-pa.googleapis.com
 gemini.google
 gemini.google.com
 geminiweb-pa.clients.google.com
@@ -288,6 +296,7 @@ google-ohttp-relay-safebrowsing.fastly-edge.com
 google-syndication.com
 google.ad
 google.ae
+google.ai
 google.al
 google.am
 google.as
@@ -504,6 +513,7 @@ googleearth.com
 googlefiber.com
 googlefiber.net
 googlefinland.com
+googlegroups.com
 googlemail.com
 googlemaps.com
 googleoptimize-cn.com
@@ -561,6 +571,7 @@ impermium.com
 itasoftware.com
 j2objc.org
 jibemobile.com
+jnn-pa.googleapis.com
 kaggle.com
 kaggle.io
 kaggle.net
@@ -570,6 +581,7 @@ keyhole.com
 keytransparency.com
 keytransparency.foo
 keytransparency.org
+labstailwind.pa.googleapis.com
 lanternal.com
 like.com
 madewithcode.com
@@ -632,6 +644,7 @@ polymerproject.org
 postini.com
 preprod-publicca.googleapis.com
 privacysandbox.com
+proactivebackend-pa.googleapis.com
 projectara.com
 projectbaseline.com
 pub.dev
@@ -642,6 +655,7 @@ quickoffice.com
 quiksee.com
 revolv.com
 ridepenguin.com
+robinfrontend-pa.googleapis.com
 run.app
 savethedate.foo
 saynow.com
@@ -728,6 +742,7 @@ solveforx.com
 stadia.dev
 stcroixmosquito.com
 stcroixmosquitoproject.com
+stitch.googleapis.com
 studywatchbyverily.com
 studywatchbyverily.org
 stxmosquito.com
@@ -773,6 +788,7 @@ webrtc.org
 weltweitwachsen.de
 whatbrowser.org
 whats.new
+wide-youtube.l.google.com
 widevine.com
 withgoogle.com
 withyoutube.com
@@ -795,6 +811,7 @@ xplr.co
 youtu.be
 youtube-3rd-party.com
 youtube-nocookie.com
+youtube-ui.l.google.com
 youtube.ae
 youtube.al
 youtube.am
@@ -818,10 +835,15 @@ youtube.co.hu
 youtube.co.id
 youtube.co.il
 youtube.co.in
+youtube.co.it
 youtube.co.ke
 youtube.co.kr
 youtube.co.ma
+youtube.co.me
+youtube.co.ni
+youtube.co.nl
 youtube.co.nz
+youtube.co.rs
 youtube.co.th
 youtube.co.tz
 youtube.co.ug
@@ -839,6 +861,7 @@ youtube.com.bo
 youtube.com.br
 youtube.com.by
 youtube.com.co
+youtube.com.cy
 youtube.com.do
 youtube.com.ec
 youtube.com.ee
@@ -851,6 +874,7 @@ youtube.com.hn
 youtube.com.hr
 youtube.com.jm
 youtube.com.jo
+youtube.com.kh
 youtube.com.kw
 youtube.com.lb
 youtube.com.lv
@@ -882,15 +906,19 @@ youtube.cr
 youtube.cz
 youtube.de
 youtube.dk
+youtube.ec
 youtube.ee
 youtube.es
 youtube.fi
 youtube.fr
 youtube.ge
+youtube.googleapis.com
 youtube.gr
 youtube.gt
+youtube.hn
 youtube.hr
 youtube.hu
+youtube.id
 youtube.ie
 youtube.in
 youtube.iq
@@ -900,6 +928,7 @@ youtube.jo
 youtube.kr
 youtube.kz
 youtube.la
+youtube.li
 youtube.lk
 youtube.lt
 youtube.lu
@@ -941,7 +970,9 @@ youtube.ua
 youtube.ug
 youtube.uy
 youtube.vn
+youtubebrandcast.com
 youtubeeducation.com
+youtubeembeddedplayer.googleapis.com
 youtubefanfest.com
 youtubegaming.com
 youtubego.co.id
@@ -950,8 +981,11 @@ youtubego.com
 youtubego.com.br
 youtubego.id
 youtubego.in
+youtubei.googleapis.com
 youtubekids.com
 youtubemobilesupport.com
+youtubemusic.com
+youtubetv.com
 yt.be
 yt3.googleusercontent.com
 ytimg.com

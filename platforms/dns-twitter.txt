@@ -1,5 +1,6 @@
 abs-0.twimg.com
 abs.twimg.com
+ads-api.twitter.com
 ads-twitter.com
 api-0-4-0.twitter.com
 api-0-4-2.twitter.com
@@ -40,6 +41,7 @@ api.twitter.com
 cdn.syndication.twimg.com
 cms-twdigitalassets.com
 dc-api.twitter.com
+o30969.ingest.us.sentry.io
 pbs-ak.twimg.com
 pbs.twimg.com
 pbs.twimg.com.akamaized.net

@@ -1,6 +1,10 @@
 abtest-sg-tiktok.byteoversea.com
 abtest-va-tiktok.byteoversea.com
 account-tiktok.com
+ads-api.tiktok.com
+ads-sg.tiktok.com
+ads.tiktok.com
+analytics-sg.tiktok.com
 analytics.tiktok.com
 api.tiktok.com
 bytedapm.com
